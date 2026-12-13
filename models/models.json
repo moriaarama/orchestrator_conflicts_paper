@@ -48,6 +48,6 @@
   "pipeline_models": {
     "contradiction_generation": "Gemini 3.1 Pro (web interface)",
     "blind_verification": "Gemini (fresh web session)",
-    "trace_annotation": "LLM annotator (clinician review in progress)"
+    "trace_annotation": "Gemini 4 (clinician review in progress)"
   }
 }

@@ -1,7 +1,7 @@
 # Reasoning-trace annotation rubric (tool format)
 
 Every tool-format run (900 runs: 3 models x 100 cases x 3 seeds) was annotated with the fields below. The
-annotator (an LLM annotator in an agentic analysis environment) saw the full reasoning trace, the final
+annotator (Gemini 4, in an agentic analysis environment) saw the full reasoning trace, the final
 answer, the diagnosis, the gold triage and the original and altered agent results. Every supporting
 quotation was matched exactly to the run output (508/508 matched). The annotations are in
 `data/annotations/`. Clinician review of the annotations is in progress.

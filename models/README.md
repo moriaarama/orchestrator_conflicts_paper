@@ -25,4 +25,4 @@ version is [`models.json`](models.json).
 |---|---|---|
 | Contradiction generation and the 6 synthetic baseline exams | Gemini 3.1 Pro | Gemini web interface (`src/gemini_ui.py`, prompts in `prompts/conflict_generation/`) |
 | Blind verification of every case | Gemini (fresh session) | Gemini web interface |
-| Reasoning-trace annotation (tool format) | LLM annotator (clinician review in progress) | agentic analysis environment; rubric in `prompts/annotation/rubric.md` |
+| Reasoning-trace annotation (tool format) | Gemini 4 (clinician review in progress) | agentic analysis environment; rubric in `prompts/annotation/rubric.md` |
