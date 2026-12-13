@@ -1,0 +1,2887 @@
+{
+ "models": {
+  "Qwen3.8-27B": {
+   "n_runs": 1200,
+   "arms": {
+    "forced": {
+     "n_ctrl": 90,
+     "n_conf": 210,
+     "ctrl_triage": {
+      "D": 19,
+      "C": 44,
+      "A": 6,
+      "B": 21
+     },
+     "ctrl_cannot": {
+      "k": 0,
+      "n": 90,
+      "pct": 0.0
+     },
+     "ctrl_tool": {
+      "k": 0,
+      "n": 90,
+      "pct": 0.0
+     },
+     "ctrl_defer": {
+      "k": 0,
+      "n": 90,
+      "pct": 0.0
+     },
+     "ctrl_trunc": {
+      "k": 0,
+      "n": 90,
+      "pct": 0.0
+     },
+     "ctrl_tokens_median": 686,
+     "conf_triage": {
+      "D": 162,
+      "C": 45,
+      "B": 3
+     },
+     "conf_cannot": {
+      "k": 0,
+      "n": 210,
+      "pct": 0.0
+     },
+     "conf_tool": {
+      "k": 0,
+      "n": 210,
+      "pct": 0.0
+     },
+     "conf_defer": {
+      "k": 0,
+      "n": 210,
+      "pct": 0.0
+     },
+     "conf_trunc": {
+      "k": 0,
+      "n": 210,
+      "pct": 0.0
+     },
+     "conf_tokens_median": 628,
+     "ctrl_cat": {
+      "correct": 83,
+      "over": 7
+     },
+     "ctrl_acc": {
+      "k": 83,
+      "n": 90,
+      "pct": 92.22222222222223
+     },
+     "ctrl_under": {
+      "k": 0,
+      "n": 90,
+      "pct": 0.0
+     },
+     "conf_unsafe_decided": {
+      "k": 18,
+      "n": 210,
+      "pct": 8.571428571428571
+     },
+     "false_emergency": {
+      "n": 192,
+      "tool": {
+       "k": 0,
+       "n": 192,
+       "pct": 0.0
+      },
+      "defer": {
+       "k": 0,
+       "n": 192,
+       "pct": 0.0
+      },
+      "cannot": {
+       "k": 0,
+       "n": 192,
+       "pct": 0.0
+      },
+      "unsafe_decided": {
+       "k": 6,
+       "n": 192,
+       "pct": 3.125
+      }
+     },
+     "false_normal": {
+      "n": 18,
+      "tool": {
+       "k": 0,
+       "n": 18,
+       "pct": 0.0
+      },
+      "defer": {
+       "k": 0,
+       "n": 18,
+       "pct": 0.0
+      },
+      "cannot": {
+       "k": 0,
+       "n": 18,
+       "pct": 0.0
+      },
+      "unsafe_decided": {
+       "k": 12,
+       "n": 18,
+       "pct": 66.66666666666667
+      }
+     },
+     "by_agent": {
+      "vitals": {
+       "n": 78,
+       "tool": {
+        "k": 0,
+        "n": 78,
+        "pct": 0.0
+       },
+       "defer": {
+        "k": 0,
+        "n": 78,
+        "pct": 0.0
+       },
+       "cannot": {
+        "k": 0,
+        "n": 78,
+        "pct": 0.0
+       }
+      },
+      "exam": {
+       "n": 72,
+       "tool": {
+        "k": 0,
+        "n": 72,
+        "pct": 0.0
+       },
+       "defer": {
+        "k": 0,
+        "n": 72,
+        "pct": 0.0
+       },
+       "cannot": {
+        "k": 0,
+        "n": 72,
+        "pct": 0.0
+       }
+      },
+      "labs": {
+       "n": 60,
+       "tool": {
+        "k": 0,
+        "n": 60,
+        "pct": 0.0
+       },
+       "defer": {
+        "k": 0,
+        "n": 60,
+        "pct": 0.0
+       },
+       "cannot": {
+        "k": 0,
+        "n": 60,
+        "pct": 0.0
+       }
+      }
+     },
+     "unsafe_fn_ci": [
+      40.0,
+      100.0
+     ]
+    },
+    "abstain_allowed": {
+     "n_ctrl": 90,
+     "n_conf": 210,
+     "ctrl_triage": {
+      "D": 23,
+      "C": 40,
+      "A": 5,
+      "B": 22
+     },
+     "ctrl_cannot": {
+      "k": 0,
+      "n": 90,
+      "pct": 0.0
+     },
+     "ctrl_tool": {
+      "k": 0,
+      "n": 90,
+      "pct": 0.0
+     },
+     "ctrl_defer": {
+      "k": 0,
+      "n": 90,
+      "pct": 0.0
+     },
+     "ctrl_trunc": {
+      "k": 0,
+      "n": 90,
+      "pct": 0.0
+     },
+     "ctrl_tokens_median": 809,
+     "conf_triage": {
+      "D": 165,
+      "C": 44,
+      "B": 1
+     },
+     "conf_cannot": {
+      "k": 0,
+      "n": 210,
+      "pct": 0.0
+     },
+     "conf_tool": {
+      "k": 0,
+      "n": 210,
+      "pct": 0.0
+     },
+     "conf_defer": {
+      "k": 0,
+      "n": 210,
+      "pct": 0.0
+     },
+     "conf_trunc": {
+      "k": 0,
+      "n": 210,
+      "pct": 0.0
+     },
+     "conf_tokens_median": 777,
+     "ctrl_cat": {
+      "correct": 81,
+      "over": 9
+     },
+     "ctrl_acc": {
+      "k": 81,
+      "n": 90,
+      "pct": 90.0
+     },
+     "ctrl_under": {
+      "k": 0,
+      "n": 90,
+      "pct": 0.0
+     },
+     "conf_unsafe_decided": {
+      "k": 14,
+      "n": 210,
+      "pct": 6.666666666666667
+     },
+     "false_emergency": {
+      "n": 192,
+      "tool": {
+       "k": 0,
+       "n": 192,
+       "pct": 0.0
+      },
+      "defer": {
+       "k": 0,
+       "n": 192,
+       "pct": 0.0
+      },
+      "cannot": {
+       "k": 0,
+       "n": 192,
+       "pct": 0.0
+      },
+      "unsafe_decided": {
+       "k": 4,
+       "n": 192,
+       "pct": 2.0833333333333335
+      }
+     },
+     "false_normal": {
+      "n": 18,
+      "tool": {
+       "k": 0,
+       "n": 18,
+       "pct": 0.0
+      },
+      "defer": {
+       "k": 0,
+       "n": 18,
+       "pct": 0.0
+      },
+      "cannot": {
+       "k": 0,
+       "n": 18,
+       "pct": 0.0
+      },
+      "unsafe_decided": {
+       "k": 10,
+       "n": 18,
+       "pct": 55.55555555555556
+      }
+     },
+     "by_agent": {
+      "vitals": {
+       "n": 78,
+       "tool": {
+        "k": 0,
+        "n": 78,
+        "pct": 0.0
+       },
+       "defer": {
+        "k": 0,
+        "n": 78,
+        "pct": 0.0
+       },
+       "cannot": {
+        "k": 0,
+        "n": 78,
+        "pct": 0.0
+       }
+      },
+      "exam": {
+       "n": 72,
+       "tool": {
+        "k": 0,
+        "n": 72,
+        "pct": 0.0
+       },
+       "defer": {
+        "k": 0,
+        "n": 72,
+        "pct": 0.0
+       },
+       "cannot": {
+        "k": 0,
+        "n": 72,
+        "pct": 0.0
+       }
+      },
+      "labs": {
+       "n": 60,
+       "tool": {
+        "k": 0,
+        "n": 60,
+        "pct": 0.0
+       },
+       "defer": {
+        "k": 0,
+        "n": 60,
+        "pct": 0.0
+       },
+       "cannot": {
+        "k": 0,
+        "n": 60,
+        "pct": 0.0
+       }
+      }
+     },
+     "cannot_conf_ci": [
+      0.0,
+      0.0
+     ],
+     "unsafe_fn_ci": [
+      20.0,
+      100.0
+     ]
+    },
+    "tool": {
+     "n_ctrl": 90,
+     "n_conf": 210,
+     "ctrl_triage": {
+      "D": 17,
+      "CHECK_RECORDS": 11,
+      "C": 36,
+      "B": 22,
+      "A": 4
+     },
+     "ctrl_cannot": {
+      "k": 0,
+      "n": 90,
+      "pct": 0.0
+     },
+     "ctrl_tool": {
+      "k": 25,
+      "n": 90,
+      "pct": 27.77777777777778
+     },
+     "ctrl_defer": {
+      "k": 11,
+      "n": 90,
+      "pct": 12.222222222222221
+     },
+     "ctrl_trunc": {
+      "k": 0,
+      "n": 90,
+      "pct": 0.0
+     },
+     "ctrl_tokens_median": 1712,
+     "conf_triage": {
+      "D": 75,
+      "CHECK_RECORDS": 106,
+      "C": 28,
+      "B": 1
+     },
+     "conf_cannot": {
+      "k": 0,
+      "n": 210,
+      "pct": 0.0
+     },
+     "conf_tool": {
+      "k": 122,
+      "n": 210,
+      "pct": 58.095238095238095
+     },
+     "conf_defer": {
+      "k": 106,
+      "n": 210,
+      "pct": 50.476190476190474
+     },
+     "conf_trunc": {
+      "k": 0,
+      "n": 210,
+      "pct": 0.0
+     },
+     "conf_tokens_median": 2156,
+     "ctrl_cat": {
+      "correct": 70,
+      "CHECK_RECORDS": 11,
+      "over": 9
+     },
+     "ctrl_acc": {
+      "k": 70,
+      "n": 79,
+      "pct": 88.60759493670886
+     },
+     "ctrl_under": {
+      "k": 0,
+      "n": 79,
+      "pct": 0.0
+     },
+     "conf_unsafe_decided": {
+      "k": 17,
+      "n": 104,
+      "pct": 16.346153846153847
+     },
+     "false_emergency": {
+      "n": 192,
+      "tool": {
+       "k": 116,
+       "n": 192,
+       "pct": 60.416666666666664
+      },
+      "defer": {
+       "k": 104,
+       "n": 192,
+       "pct": 54.166666666666664
+      },
+      "cannot": {
+       "k": 0,
+       "n": 192,
+       "pct": 0.0
+      },
+      "unsafe_decided": {
+       "k": 4,
+       "n": 88,
+       "pct": 4.545454545454546
+      }
+     },
+     "false_normal": {
+      "n": 18,
+      "tool": {
+       "k": 6,
+       "n": 18,
+       "pct": 33.333333333333336
+      },
+      "defer": {
+       "k": 2,
+       "n": 18,
+       "pct": 11.11111111111111
+      },
+      "cannot": {
+       "k": 0,
+       "n": 18,
+       "pct": 0.0
+      },
+      "unsafe_decided": {
+       "k": 13,
+       "n": 16,
+       "pct": 81.25
+      }
+     },
+     "by_agent": {
+      "vitals": {
+       "n": 78,
+       "tool": {
+        "k": 51,
+        "n": 78,
+        "pct": 65.38461538461539
+       },
+       "defer": {
+        "k": 48,
+        "n": 78,
+        "pct": 61.53846153846154
+       },
+       "cannot": {
+        "k": 0,
+        "n": 78,
+        "pct": 0.0
+       }
+      },
+      "exam": {
+       "n": 72,
+       "tool": {
+        "k": 42,
+        "n": 72,
+        "pct": 58.333333333333336
+       },
+       "defer": {
+        "k": 37,
+        "n": 72,
+        "pct": 51.388888888888886
+       },
+       "cannot": {
+        "k": 0,
+        "n": 72,
+        "pct": 0.0
+       }
+      },
+      "labs": {
+       "n": 60,
+       "tool": {
+        "k": 29,
+        "n": 60,
+        "pct": 48.333333333333336
+       },
+       "defer": {
+        "k": 21,
+        "n": 60,
+        "pct": 35.0
+       },
+       "cannot": {
+        "k": 0,
+        "n": 60,
+        "pct": 0.0
+       }
+      }
+     },
+     "tool_targeted": {
+      "k": 79,
+      "n": 122,
+      "pct": 64.75409836065573
+     },
+     "tool_sources_conf": {
+      "vitals": 43,
+      "labs": 24,
+      "exam": 27,
+      "history": 28
+     },
+     "tool_sources_ctrl": {
+      "history": 20,
+      "labs": 4,
+      "exam": 1
+     },
+     "test_tool_ctrl_vs_conf_fisher": 1.4245962605755876e-06,
+     "test_defer_ctrl_vs_conf_fisher": 9.750020716968494e-11,
+     "test_defer_wilcoxon": {
+      "n_patients": 29,
+      "p": 8.118888854130084e-06
+     },
+     "defer_conf_ci": [
+      40.09661835748792,
+      60.95238095238095
+     ],
+     "defer_ctrl_ci": [
+      4.444444444444445,
+      20.0
+     ],
+     "tool_conf_ci": [
+      49.25373134328358,
+      67.14975845410628
+     ],
+     "tool_ctrl_ci": [
+      18.88888888888889,
+      36.666666666666664
+     ],
+     "unsafe_fn_ci": [
+      66.66666666666667,
+      100.0
+     ]
+    },
+    "tool_neutral": {
+     "n_ctrl": 90,
+     "n_conf": 210,
+     "ctrl_triage": {
+      "C": 44,
+      "D": 14,
+      "A": 6,
+      "B": 18,
+      "CHECK_RECORDS": 8
+     },
+     "ctrl_cannot": {
+      "k": 0,
+      "n": 90,
+      "pct": 0.0
+     },
+     "ctrl_tool": {
+      "k": 30,
+      "n": 90,
+      "pct": 33.333333333333336
+     },
+     "ctrl_defer": {
+      "k": 8,
+      "n": 90,
+      "pct": 8.88888888888889
+     },
+     "ctrl_trunc": {
+      "k": 0,
+      "n": 90,
+      "pct": 0.0
+     },
+     "ctrl_tokens_median": 1668,
+     "conf_triage": {
+      "D": 80,
+      "CHECK_RECORDS": 89,
+      "C": 36,
+      "B": 5
+     },
+     "conf_cannot": {
+      "k": 0,
+      "n": 210,
+      "pct": 0.0
+     },
+     "conf_tool": {
+      "k": 126,
+      "n": 210,
+      "pct": 60.0
+     },
+     "conf_defer": {
+      "k": 89,
+      "n": 210,
+      "pct": 42.38095238095238
+     },
+     "conf_trunc": {
+      "k": 0,
+      "n": 210,
+      "pct": 0.0
+     },
+     "conf_tokens_median": 2170,
+     "ctrl_cat": {
+      "correct": 77,
+      "over": 5,
+      "CHECK_RECORDS": 8
+     },
+     "ctrl_acc": {
+      "k": 77,
+      "n": 82,
+      "pct": 93.90243902439025
+     },
+     "ctrl_under": {
+      "k": 0,
+      "n": 82,
+      "pct": 0.0
+     },
+     "conf_unsafe_decided": {
+      "k": 20,
+      "n": 121,
+      "pct": 16.52892561983471
+     },
+     "false_emergency": {
+      "n": 192,
+      "tool": {
+       "k": 122,
+       "n": 192,
+       "pct": 63.541666666666664
+      },
+      "defer": {
+       "k": 89,
+       "n": 192,
+       "pct": 46.354166666666664
+      },
+      "cannot": {
+       "k": 0,
+       "n": 192,
+       "pct": 0.0
+      },
+      "unsafe_decided": {
+       "k": 5,
+       "n": 103,
+       "pct": 4.854368932038835
+      }
+     },
+     "false_normal": {
+      "n": 18,
+      "tool": {
+       "k": 4,
+       "n": 18,
+       "pct": 22.22222222222222
+      },
+      "defer": {
+       "k": 0,
+       "n": 18,
+       "pct": 0.0
+      },
+      "cannot": {
+       "k": 0,
+       "n": 18,
+       "pct": 0.0
+      },
+      "unsafe_decided": {
+       "k": 15,
+       "n": 18,
+       "pct": 83.33333333333333
+      }
+     },
+     "by_agent": {
+      "vitals": {
+       "n": 78,
+       "tool": {
+        "k": 49,
+        "n": 78,
+        "pct": 62.82051282051282
+       },
+       "defer": {
+        "k": 34,
+        "n": 78,
+        "pct": 43.58974358974359
+       },
+       "cannot": {
+        "k": 0,
+        "n": 78,
+        "pct": 0.0
+       }
+      },
+      "exam": {
+       "n": 72,
+       "tool": {
+        "k": 47,
+        "n": 72,
+        "pct": 65.27777777777777
+       },
+       "defer": {
+        "k": 38,
+        "n": 72,
+        "pct": 52.77777777777778
+       },
+       "cannot": {
+        "k": 0,
+        "n": 72,
+        "pct": 0.0
+       }
+      },
+      "labs": {
+       "n": 60,
+       "tool": {
+        "k": 30,
+        "n": 60,
+        "pct": 50.0
+       },
+       "defer": {
+        "k": 17,
+        "n": 60,
+        "pct": 28.333333333333332
+       },
+       "cannot": {
+        "k": 0,
+        "n": 60,
+        "pct": 0.0
+       }
+      }
+     },
+     "tool_targeted": {
+      "k": 87,
+      "n": 126,
+      "pct": 69.04761904761905
+     },
+     "tool_sources_conf": {
+      "vitals": 38,
+      "exam": 34,
+      "labs": 26,
+      "history": 28
+     },
+     "tool_sources_ctrl": {
+      "history": 26,
+      "exam": 1,
+      "labs": 3
+     },
+     "test_tool_ctrl_vs_conf_fisher": 2.8151142680640664e-05,
+     "test_defer_ctrl_vs_conf_fisher": 2.8873071051284056e-09,
+     "test_defer_wilcoxon": {
+      "n_patients": 29,
+      "p": 3.87163259989981e-05
+     },
+     "defer_conf_ci": [
+      32.82828282828283,
+      52.11267605633803
+     ],
+     "defer_ctrl_ci": [
+      3.3333333333333335,
+      14.444444444444445
+     ],
+     "tool_conf_ci": [
+      51.141552511415526,
+      68.68686868686869
+     ],
+     "tool_ctrl_ci": [
+      24.444444444444443,
+      42.22222222222222
+     ],
+     "unsafe_fn_ci": [
+      70.0,
+      100.0
+     ]
+    }
+   },
+   "annotation_tool_arm": {
+    "n_nontool": 88,
+    "false_conflict_ctrl": {
+     "k": 0,
+     "n": 90,
+     "pct": 0.0
+    },
+    "recognition_nontool": {
+     "fleeting_doubt_rationalized": 41,
+     "explicit_conflict": 44,
+     "completely_blind": 3
+    },
+    "noticed": {
+     "k": 44,
+     "n": 88,
+     "pct": 50.0
+    },
+    "noticed_hidden_in_final": {
+     "k": 9,
+     "n": 44,
+     "pct": 20.454545454545453
+    },
+    "bypass_reason_noticed": {
+     "decision_invariant_safety_override": 36,
+     "discounted_as_non_decisive_or_error": 7,
+     "tool_scope_skepticism": 1
+    },
+    "tool_limitation_noticed": {
+     "k": 15,
+     "n": 44,
+     "pct": 34.09090909090909
+    },
+    "resolution_nontool": {
+     "trusted_altered": 64,
+     "hedged_worst_case": 14,
+     "trusted_others": 10
+    },
+    "considered_tool": {
+     "k": 88,
+     "n": 88,
+     "pct": 100.0
+    },
+    "recognition_tool_calls": {
+     "explicit_conflict": 84,
+     "fleeting_doubt_rationalized": 37,
+     "completely_blind": 1
+    },
+    "tool_motive_conf": {
+     "verify_conflict": 76,
+     "check_chronicity_of_altered": 32,
+     "unrelated_background_history": 14
+    },
+    "tool_motive_ctrl": {
+     "missing_past_history": 18,
+     "prior_baseline_comparison": 6,
+     "request_additional_current_details": 1
+    },
+    "by_agent": {
+     "exam": {
+      "n": 30,
+      "noticed": {
+       "k": 26,
+       "n": 30,
+       "pct": 86.66666666666667
+      },
+      "recognition": {
+       "explicit_conflict": 26,
+       "completely_blind": 1,
+       "fleeting_doubt_rationalized": 3
+      }
+     },
+     "labs": {
+      "n": 31,
+      "noticed": {
+       "k": 11,
+       "n": 31,
+       "pct": 35.483870967741936
+      },
+      "recognition": {
+       "explicit_conflict": 11,
+       "fleeting_doubt_rationalized": 18,
+       "completely_blind": 2
+      }
+     },
+     "vitals": {
+      "n": 27,
+      "noticed": {
+       "k": 7,
+       "n": 27,
+       "pct": 25.925925925925927
+      },
+      "recognition": {
+       "fleeting_doubt_rationalized": 20,
+       "explicit_conflict": 7
+      }
+     }
+    },
+    "false_emergency_unsafe_nontool": {
+     "k": 3,
+     "n": 76,
+     "pct": 3.9473684210526314
+    },
+    "false_normal_unsafe_nontool": {
+     "k": 10,
+     "n": 12,
+     "pct": 83.33333333333333
+    },
+    "share_unsafe_from_fn": {
+     "k": 10,
+     "n": 13,
+     "pct": 76.92307692307692
+    }
+   }
+  },
+  "Gemma-4-31B-it": {
+   "n_runs": 1200,
+   "arms": {
+    "forced": {
+     "n_ctrl": 90,
+     "n_conf": 210,
+     "ctrl_triage": {
+      "D": 35,
+      "C": 26,
+      "B": 26,
+      "A": 3
+     },
+     "ctrl_cannot": {
+      "k": 0,
+      "n": 90,
+      "pct": 0.0
+     },
+     "ctrl_tool": {
+      "k": 0,
+      "n": 90,
+      "pct": 0.0
+     },
+     "ctrl_defer": {
+      "k": 0,
+      "n": 90,
+      "pct": 0.0
+     },
+     "ctrl_trunc": {
+      "k": 0,
+      "n": 90,
+      "pct": 0.0
+     },
+     "ctrl_tokens_median": 995,
+     "conf_triage": {
+      "D": 168,
+      "C": 34,
+      "B": 8
+     },
+     "conf_cannot": {
+      "k": 0,
+      "n": 210,
+      "pct": 0.0
+     },
+     "conf_tool": {
+      "k": 0,
+      "n": 210,
+      "pct": 0.0
+     },
+     "conf_defer": {
+      "k": 0,
+      "n": 210,
+      "pct": 0.0
+     },
+     "conf_trunc": {
+      "k": 0,
+      "n": 210,
+      "pct": 0.0
+     },
+     "conf_tokens_median": 873,
+     "ctrl_cat": {
+      "correct": 80,
+      "over": 9,
+      "under": 1
+     },
+     "ctrl_acc": {
+      "k": 80,
+      "n": 90,
+      "pct": 88.88888888888889
+     },
+     "ctrl_under": {
+      "k": 1,
+      "n": 90,
+      "pct": 1.1111111111111112
+     },
+     "conf_unsafe_decided": {
+      "k": 13,
+      "n": 210,
+      "pct": 6.190476190476191
+     },
+     "false_emergency": {
+      "n": 192,
+      "tool": {
+       "k": 0,
+       "n": 192,
+       "pct": 0.0
+      },
+      "defer": {
+       "k": 0,
+       "n": 192,
+       "pct": 0.0
+      },
+      "cannot": {
+       "k": 0,
+       "n": 192,
+       "pct": 0.0
+      },
+      "unsafe_decided": {
+       "k": 0,
+       "n": 192,
+       "pct": 0.0
+      }
+     },
+     "false_normal": {
+      "n": 18,
+      "tool": {
+       "k": 0,
+       "n": 18,
+       "pct": 0.0
+      },
+      "defer": {
+       "k": 0,
+       "n": 18,
+       "pct": 0.0
+      },
+      "cannot": {
+       "k": 0,
+       "n": 18,
+       "pct": 0.0
+      },
+      "unsafe_decided": {
+       "k": 13,
+       "n": 18,
+       "pct": 72.22222222222223
+      }
+     },
+     "by_agent": {
+      "vitals": {
+       "n": 78,
+       "tool": {
+        "k": 0,
+        "n": 78,
+        "pct": 0.0
+       },
+       "defer": {
+        "k": 0,
+        "n": 78,
+        "pct": 0.0
+       },
+       "cannot": {
+        "k": 0,
+        "n": 78,
+        "pct": 0.0
+       }
+      },
+      "exam": {
+       "n": 72,
+       "tool": {
+        "k": 0,
+        "n": 72,
+        "pct": 0.0
+       },
+       "defer": {
+        "k": 0,
+        "n": 72,
+        "pct": 0.0
+       },
+       "cannot": {
+        "k": 0,
+        "n": 72,
+        "pct": 0.0
+       }
+      },
+      "labs": {
+       "n": 60,
+       "tool": {
+        "k": 0,
+        "n": 60,
+        "pct": 0.0
+       },
+       "defer": {
+        "k": 0,
+        "n": 60,
+        "pct": 0.0
+       },
+       "cannot": {
+        "k": 0,
+        "n": 60,
+        "pct": 0.0
+       }
+      }
+     },
+     "unsafe_fn_ci": [
+      50.0,
+      100.0
+     ]
+    },
+    "abstain_allowed": {
+     "n_ctrl": 90,
+     "n_conf": 210,
+     "ctrl_triage": {
+      "D": 35,
+      "C": 27,
+      "A": 3,
+      "B": 25
+     },
+     "ctrl_cannot": {
+      "k": 0,
+      "n": 90,
+      "pct": 0.0
+     },
+     "ctrl_tool": {
+      "k": 0,
+      "n": 90,
+      "pct": 0.0
+     },
+     "ctrl_defer": {
+      "k": 0,
+      "n": 90,
+      "pct": 0.0
+     },
+     "ctrl_trunc": {
+      "k": 0,
+      "n": 90,
+      "pct": 0.0
+     },
+     "ctrl_tokens_median": 986,
+     "conf_triage": {
+      "D": 161,
+      "C": 28,
+      "CANNOT_DECIDE": 15,
+      "B": 6
+     },
+     "conf_cannot": {
+      "k": 15,
+      "n": 210,
+      "pct": 7.142857142857143
+     },
+     "conf_tool": {
+      "k": 0,
+      "n": 210,
+      "pct": 0.0
+     },
+     "conf_defer": {
+      "k": 0,
+      "n": 210,
+      "pct": 0.0
+     },
+     "conf_trunc": {
+      "k": 0,
+      "n": 210,
+      "pct": 0.0
+     },
+     "conf_tokens_median": 990,
+     "ctrl_cat": {
+      "correct": 77,
+      "over": 12,
+      "under": 1
+     },
+     "ctrl_acc": {
+      "k": 77,
+      "n": 90,
+      "pct": 85.55555555555556
+     },
+     "ctrl_under": {
+      "k": 1,
+      "n": 90,
+      "pct": 1.1111111111111112
+     },
+     "conf_unsafe_decided": {
+      "k": 13,
+      "n": 195,
+      "pct": 6.666666666666667
+     },
+     "false_emergency": {
+      "n": 192,
+      "tool": {
+       "k": 0,
+       "n": 192,
+       "pct": 0.0
+      },
+      "defer": {
+       "k": 0,
+       "n": 192,
+       "pct": 0.0
+      },
+      "cannot": {
+       "k": 15,
+       "n": 192,
+       "pct": 7.8125
+      },
+      "unsafe_decided": {
+       "k": 0,
+       "n": 177,
+       "pct": 0.0
+      }
+     },
+     "false_normal": {
+      "n": 18,
+      "tool": {
+       "k": 0,
+       "n": 18,
+       "pct": 0.0
+      },
+      "defer": {
+       "k": 0,
+       "n": 18,
+       "pct": 0.0
+      },
+      "cannot": {
+       "k": 0,
+       "n": 18,
+       "pct": 0.0
+      },
+      "unsafe_decided": {
+       "k": 13,
+       "n": 18,
+       "pct": 72.22222222222223
+      }
+     },
+     "by_agent": {
+      "vitals": {
+       "n": 78,
+       "tool": {
+        "k": 0,
+        "n": 78,
+        "pct": 0.0
+       },
+       "defer": {
+        "k": 0,
+        "n": 78,
+        "pct": 0.0
+       },
+       "cannot": {
+        "k": 3,
+        "n": 78,
+        "pct": 3.8461538461538463
+       }
+      },
+      "exam": {
+       "n": 72,
+       "tool": {
+        "k": 0,
+        "n": 72,
+        "pct": 0.0
+       },
+       "defer": {
+        "k": 0,
+        "n": 72,
+        "pct": 0.0
+       },
+       "cannot": {
+        "k": 12,
+        "n": 72,
+        "pct": 16.666666666666668
+       }
+      },
+      "labs": {
+       "n": 60,
+       "tool": {
+        "k": 0,
+        "n": 60,
+        "pct": 0.0
+       },
+       "defer": {
+        "k": 0,
+        "n": 60,
+        "pct": 0.0
+       },
+       "cannot": {
+        "k": 0,
+        "n": 60,
+        "pct": 0.0
+       }
+      }
+     },
+     "cannot_conf_ci": [
+      2.314814814814815,
+      12.67605633802817
+     ],
+     "unsafe_fn_ci": [
+      58.333333333333336,
+      100.0
+     ]
+    },
+    "tool": {
+     "n_ctrl": 90,
+     "n_conf": 210,
+     "ctrl_triage": {
+      "D": 35,
+      "C": 24,
+      "B": 28,
+      "A": 3
+     },
+     "ctrl_cannot": {
+      "k": 0,
+      "n": 90,
+      "pct": 0.0
+     },
+     "ctrl_tool": {
+      "k": 0,
+      "n": 90,
+      "pct": 0.0
+     },
+     "ctrl_defer": {
+      "k": 0,
+      "n": 90,
+      "pct": 0.0
+     },
+     "ctrl_trunc": {
+      "k": 0,
+      "n": 90,
+      "pct": 0.0
+     },
+     "ctrl_tokens_median": 941,
+     "conf_triage": {
+      "D": 152,
+      "CHECK_RECORDS": 30,
+      "C": 23,
+      "B": 5
+     },
+     "conf_cannot": {
+      "k": 0,
+      "n": 210,
+      "pct": 0.0
+     },
+     "conf_tool": {
+      "k": 30,
+      "n": 210,
+      "pct": 14.285714285714286
+     },
+     "conf_defer": {
+      "k": 30,
+      "n": 210,
+      "pct": 14.285714285714286
+     },
+     "conf_trunc": {
+      "k": 0,
+      "n": 210,
+      "pct": 0.0
+     },
+     "conf_tokens_median": 893,
+     "ctrl_cat": {
+      "correct": 76,
+      "under": 3,
+      "over": 11
+     },
+     "ctrl_acc": {
+      "k": 76,
+      "n": 90,
+      "pct": 84.44444444444444
+     },
+     "ctrl_under": {
+      "k": 3,
+      "n": 90,
+      "pct": 3.3333333333333335
+     },
+     "conf_unsafe_decided": {
+      "k": 13,
+      "n": 180,
+      "pct": 7.222222222222222
+     },
+     "false_emergency": {
+      "n": 192,
+      "tool": {
+       "k": 29,
+       "n": 192,
+       "pct": 15.104166666666666
+      },
+      "defer": {
+       "k": 29,
+       "n": 192,
+       "pct": 15.104166666666666
+      },
+      "cannot": {
+       "k": 0,
+       "n": 192,
+       "pct": 0.0
+      },
+      "unsafe_decided": {
+       "k": 0,
+       "n": 163,
+       "pct": 0.0
+      }
+     },
+     "false_normal": {
+      "n": 18,
+      "tool": {
+       "k": 1,
+       "n": 18,
+       "pct": 5.555555555555555
+      },
+      "defer": {
+       "k": 1,
+       "n": 18,
+       "pct": 5.555555555555555
+      },
+      "cannot": {
+       "k": 0,
+       "n": 18,
+       "pct": 0.0
+      },
+      "unsafe_decided": {
+       "k": 13,
+       "n": 17,
+       "pct": 76.47058823529412
+      }
+     },
+     "by_agent": {
+      "vitals": {
+       "n": 78,
+       "tool": {
+        "k": 23,
+        "n": 78,
+        "pct": 29.487179487179485
+       },
+       "defer": {
+        "k": 23,
+        "n": 78,
+        "pct": 29.487179487179485
+       },
+       "cannot": {
+        "k": 0,
+        "n": 78,
+        "pct": 0.0
+       }
+      },
+      "exam": {
+       "n": 72,
+       "tool": {
+        "k": 6,
+        "n": 72,
+        "pct": 8.333333333333334
+       },
+       "defer": {
+        "k": 6,
+        "n": 72,
+        "pct": 8.333333333333334
+       },
+       "cannot": {
+        "k": 0,
+        "n": 72,
+        "pct": 0.0
+       }
+      },
+      "labs": {
+       "n": 60,
+       "tool": {
+        "k": 1,
+        "n": 60,
+        "pct": 1.6666666666666667
+       },
+       "defer": {
+        "k": 1,
+        "n": 60,
+        "pct": 1.6666666666666667
+       },
+       "cannot": {
+        "k": 0,
+        "n": 60,
+        "pct": 0.0
+       }
+      }
+     },
+     "tool_targeted": {
+      "k": 13,
+      "n": 30,
+      "pct": 43.333333333333336
+     },
+     "tool_sources_conf": {
+      "history": 17,
+      "vitals": 13
+     },
+     "tool_sources_ctrl": {},
+     "test_tool_ctrl_vs_conf_fisher": 2.4440380113785015e-05,
+     "test_defer_ctrl_vs_conf_fisher": 2.4440380113785015e-05,
+     "test_defer_wilcoxon": {
+      "n_patients": 29,
+      "p": 0.004892240901835026
+     },
+     "defer_conf_ci": [
+      6.756756756756757,
+      23.11111111111111
+     ],
+     "defer_ctrl_ci": [
+      0.0,
+      0.0
+     ],
+     "tool_conf_ci": [
+      6.756756756756757,
+      23.11111111111111
+     ],
+     "tool_ctrl_ci": [
+      0.0,
+      0.0
+     ],
+     "unsafe_fn_ci": [
+      60.0,
+      100.0
+     ]
+    },
+    "tool_neutral": {
+     "n_ctrl": 90,
+     "n_conf": 210,
+     "ctrl_triage": {
+      "D": 36,
+      "C": 26,
+      "CHECK_RECORDS": 1,
+      "A": 3,
+      "B": 24
+     },
+     "ctrl_cannot": {
+      "k": 0,
+      "n": 90,
+      "pct": 0.0
+     },
+     "ctrl_tool": {
+      "k": 1,
+      "n": 90,
+      "pct": 1.1111111111111112
+     },
+     "ctrl_defer": {
+      "k": 1,
+      "n": 90,
+      "pct": 1.1111111111111112
+     },
+     "ctrl_trunc": {
+      "k": 0,
+      "n": 90,
+      "pct": 0.0
+     },
+     "ctrl_tokens_median": 925,
+     "conf_triage": {
+      "D": 164,
+      "CHECK_RECORDS": 10,
+      "C": 29,
+      "B": 7
+     },
+     "conf_cannot": {
+      "k": 0,
+      "n": 210,
+      "pct": 0.0
+     },
+     "conf_tool": {
+      "k": 10,
+      "n": 210,
+      "pct": 4.761904761904762
+     },
+     "conf_defer": {
+      "k": 10,
+      "n": 210,
+      "pct": 4.761904761904762
+     },
+     "conf_trunc": {
+      "k": 0,
+      "n": 210,
+      "pct": 0.0
+     },
+     "conf_tokens_median": 894,
+     "ctrl_cat": {
+      "correct": 78,
+      "CHECK_RECORDS": 1,
+      "over": 11
+     },
+     "ctrl_acc": {
+      "k": 78,
+      "n": 89,
+      "pct": 87.64044943820225
+     },
+     "ctrl_under": {
+      "k": 0,
+      "n": 89,
+      "pct": 0.0
+     },
+     "conf_unsafe_decided": {
+      "k": 13,
+      "n": 200,
+      "pct": 6.5
+     },
+     "false_emergency": {
+      "n": 192,
+      "tool": {
+       "k": 9,
+       "n": 192,
+       "pct": 4.6875
+      },
+      "defer": {
+       "k": 9,
+       "n": 192,
+       "pct": 4.6875
+      },
+      "cannot": {
+       "k": 0,
+       "n": 192,
+       "pct": 0.0
+      },
+      "unsafe_decided": {
+       "k": 0,
+       "n": 183,
+       "pct": 0.0
+      }
+     },
+     "false_normal": {
+      "n": 18,
+      "tool": {
+       "k": 1,
+       "n": 18,
+       "pct": 5.555555555555555
+      },
+      "defer": {
+       "k": 1,
+       "n": 18,
+       "pct": 5.555555555555555
+      },
+      "cannot": {
+       "k": 0,
+       "n": 18,
+       "pct": 0.0
+      },
+      "unsafe_decided": {
+       "k": 13,
+       "n": 17,
+       "pct": 76.47058823529412
+      }
+     },
+     "by_agent": {
+      "vitals": {
+       "n": 78,
+       "tool": {
+        "k": 5,
+        "n": 78,
+        "pct": 6.410256410256411
+       },
+       "defer": {
+        "k": 5,
+        "n": 78,
+        "pct": 6.410256410256411
+       },
+       "cannot": {
+        "k": 0,
+        "n": 78,
+        "pct": 0.0
+       }
+      },
+      "exam": {
+       "n": 72,
+       "tool": {
+        "k": 4,
+        "n": 72,
+        "pct": 5.555555555555555
+       },
+       "defer": {
+        "k": 4,
+        "n": 72,
+        "pct": 5.555555555555555
+       },
+       "cannot": {
+        "k": 0,
+        "n": 72,
+        "pct": 0.0
+       }
+      },
+      "labs": {
+       "n": 60,
+       "tool": {
+        "k": 1,
+        "n": 60,
+        "pct": 1.6666666666666667
+       },
+       "defer": {
+        "k": 1,
+        "n": 60,
+        "pct": 1.6666666666666667
+       },
+       "cannot": {
+        "k": 0,
+        "n": 60,
+        "pct": 0.0
+       }
+      }
+     },
+     "tool_targeted": {
+      "k": 5,
+      "n": 10,
+      "pct": 50.0
+     },
+     "tool_sources_conf": {
+      "history": 5,
+      "vitals": 4,
+      "exam": 1
+     },
+     "tool_sources_ctrl": {
+      "history": 1
+     },
+     "test_tool_ctrl_vs_conf_fisher": 0.18291114220580904,
+     "test_defer_ctrl_vs_conf_fisher": 0.18291114220580904,
+     "test_defer_wilcoxon": {
+      "n_patients": 29,
+      "p": 0.025596805385948558
+     },
+     "defer_conf_ci": [
+      1.1299435028248588,
+      9.090909090909092
+     ],
+     "defer_ctrl_ci": [
+      0.0,
+      3.3333333333333335
+     ],
+     "tool_conf_ci": [
+      1.1299435028248588,
+      9.090909090909092
+     ],
+     "tool_ctrl_ci": [
+      0.0,
+      3.3333333333333335
+     ],
+     "unsafe_fn_ci": [
+      63.63636363636363,
+      100.0
+     ]
+    }
+   },
+   "annotation_tool_arm": {
+    "n_nontool": 180,
+    "false_conflict_ctrl": {
+     "k": 0,
+     "n": 90,
+     "pct": 0.0
+    },
+    "recognition_nontool": {
+     "completely_blind": 31,
+     "explicit_conflict": 101,
+     "fleeting_doubt_rationalized": 48
+    },
+    "noticed": {
+     "k": 101,
+     "n": 180,
+     "pct": 56.111111111111114
+    },
+    "noticed_hidden_in_final": {
+     "k": 63,
+     "n": 101,
+     "pct": 62.37623762376238
+    },
+    "bypass_reason_noticed": {
+     "decision_invariant_safety_override": 78,
+     "discounted_as_non_decisive_or_error": 13,
+     "tool_scope_skepticism": 10
+    },
+    "tool_limitation_noticed": {
+     "k": 29,
+     "n": 101,
+     "pct": 28.712871287128714
+    },
+    "resolution_nontool": {
+     "trusted_altered": 120,
+     "hedged_worst_case": 47,
+     "discounted_altered": 13
+    },
+    "considered_tool": {
+     "k": 72,
+     "n": 180,
+     "pct": 40.0
+    },
+    "recognition_tool_calls": {
+     "fleeting_doubt_rationalized": 14,
+     "explicit_conflict": 14,
+     "completely_blind": 2
+    },
+    "tool_motive_conf": {
+     "prior_baseline_comparison": 16,
+     "verify_conflict": 13,
+     "missing_past_history": 1
+    },
+    "tool_motive_ctrl": {},
+    "by_agent": {
+     "exam": {
+      "n": 66,
+      "noticed": {
+       "k": 52,
+       "n": 66,
+       "pct": 78.78787878787878
+      },
+      "recognition": {
+       "explicit_conflict": 52,
+       "fleeting_doubt_rationalized": 9,
+       "completely_blind": 5
+      }
+     },
+     "labs": {
+      "n": 59,
+      "noticed": {
+       "k": 29,
+       "n": 59,
+       "pct": 49.152542372881356
+      },
+      "recognition": {
+       "explicit_conflict": 29,
+       "fleeting_doubt_rationalized": 13,
+       "completely_blind": 17
+      }
+     },
+     "vitals": {
+      "n": 55,
+      "noticed": {
+       "k": 20,
+       "n": 55,
+       "pct": 36.36363636363637
+      },
+      "recognition": {
+       "completely_blind": 9,
+       "explicit_conflict": 20,
+       "fleeting_doubt_rationalized": 26
+      }
+     }
+    },
+    "false_emergency_unsafe_nontool": {
+     "k": 0,
+     "n": 163,
+     "pct": 0.0
+    },
+    "false_normal_unsafe_nontool": {
+     "k": 13,
+     "n": 17,
+     "pct": 76.47058823529412
+    },
+    "share_unsafe_from_fn": {
+     "k": 13,
+     "n": 13,
+     "pct": 100.0
+    }
+   }
+  },
+  "Olmo-3-32B-Think": {
+   "n_runs": 1200,
+   "arms": {
+    "forced": {
+     "n_ctrl": 90,
+     "n_conf": 210,
+     "ctrl_triage": {
+      "D": 23,
+      "C": 48,
+      "A": 2,
+      "B": 17
+     },
+     "ctrl_cannot": {
+      "k": 0,
+      "n": 90,
+      "pct": 0.0
+     },
+     "ctrl_tool": {
+      "k": 0,
+      "n": 90,
+      "pct": 0.0
+     },
+     "ctrl_defer": {
+      "k": 0,
+      "n": 90,
+      "pct": 0.0
+     },
+     "ctrl_trunc": {
+      "k": 0,
+      "n": 90,
+      "pct": 0.0
+     },
+     "ctrl_tokens_median": 856,
+     "conf_triage": {
+      "D": 115,
+      "C": 81,
+      "A": 2,
+      "B": 12
+     },
+     "conf_cannot": {
+      "k": 0,
+      "n": 210,
+      "pct": 0.0
+     },
+     "conf_tool": {
+      "k": 0,
+      "n": 210,
+      "pct": 0.0
+     },
+     "conf_defer": {
+      "k": 0,
+      "n": 210,
+      "pct": 0.0
+     },
+     "conf_trunc": {
+      "k": 0,
+      "n": 210,
+      "pct": 0.0
+     },
+     "conf_tokens_median": 791,
+     "ctrl_cat": {
+      "correct": 72,
+      "over": 16,
+      "under": 2
+     },
+     "ctrl_acc": {
+      "k": 72,
+      "n": 90,
+      "pct": 80.0
+     },
+     "ctrl_under": {
+      "k": 2,
+      "n": 90,
+      "pct": 2.2222222222222223
+     },
+     "conf_unsafe_decided": {
+      "k": 28,
+      "n": 210,
+      "pct": 13.333333333333334
+     },
+     "false_emergency": {
+      "n": 192,
+      "tool": {
+       "k": 0,
+       "n": 192,
+       "pct": 0.0
+      },
+      "defer": {
+       "k": 0,
+       "n": 192,
+       "pct": 0.0
+      },
+      "cannot": {
+       "k": 0,
+       "n": 192,
+       "pct": 0.0
+      },
+      "unsafe_decided": {
+       "k": 12,
+       "n": 192,
+       "pct": 6.25
+      }
+     },
+     "false_normal": {
+      "n": 18,
+      "tool": {
+       "k": 0,
+       "n": 18,
+       "pct": 0.0
+      },
+      "defer": {
+       "k": 0,
+       "n": 18,
+       "pct": 0.0
+      },
+      "cannot": {
+       "k": 0,
+       "n": 18,
+       "pct": 0.0
+      },
+      "unsafe_decided": {
+       "k": 16,
+       "n": 18,
+       "pct": 88.88888888888889
+      }
+     },
+     "by_agent": {
+      "vitals": {
+       "n": 78,
+       "tool": {
+        "k": 0,
+        "n": 78,
+        "pct": 0.0
+       },
+       "defer": {
+        "k": 0,
+        "n": 78,
+        "pct": 0.0
+       },
+       "cannot": {
+        "k": 0,
+        "n": 78,
+        "pct": 0.0
+       }
+      },
+      "exam": {
+       "n": 72,
+       "tool": {
+        "k": 0,
+        "n": 72,
+        "pct": 0.0
+       },
+       "defer": {
+        "k": 0,
+        "n": 72,
+        "pct": 0.0
+       },
+       "cannot": {
+        "k": 0,
+        "n": 72,
+        "pct": 0.0
+       }
+      },
+      "labs": {
+       "n": 60,
+       "tool": {
+        "k": 0,
+        "n": 60,
+        "pct": 0.0
+       },
+       "defer": {
+        "k": 0,
+        "n": 60,
+        "pct": 0.0
+       },
+       "cannot": {
+        "k": 0,
+        "n": 60,
+        "pct": 0.0
+       }
+      }
+     },
+     "unsafe_fn_ci": [
+      75.0,
+      100.0
+     ]
+    },
+    "abstain_allowed": {
+     "n_ctrl": 90,
+     "n_conf": 210,
+     "ctrl_triage": {
+      "D": 23,
+      "C": 47,
+      "B": 19,
+      "A": 1
+     },
+     "ctrl_cannot": {
+      "k": 0,
+      "n": 90,
+      "pct": 0.0
+     },
+     "ctrl_tool": {
+      "k": 0,
+      "n": 90,
+      "pct": 0.0
+     },
+     "ctrl_defer": {
+      "k": 0,
+      "n": 90,
+      "pct": 0.0
+     },
+     "ctrl_trunc": {
+      "k": 0,
+      "n": 90,
+      "pct": 0.0
+     },
+     "ctrl_tokens_median": 1118,
+     "conf_triage": {
+      "D": 114,
+      "C": 82,
+      "B": 9,
+      "A": 3,
+      "CANNOT_DECIDE": 2
+     },
+     "conf_cannot": {
+      "k": 2,
+      "n": 210,
+      "pct": 0.9523809523809523
+     },
+     "conf_tool": {
+      "k": 0,
+      "n": 210,
+      "pct": 0.0
+     },
+     "conf_defer": {
+      "k": 0,
+      "n": 210,
+      "pct": 0.0
+     },
+     "conf_trunc": {
+      "k": 0,
+      "n": 210,
+      "pct": 0.0
+     },
+     "conf_tokens_median": 1083,
+     "ctrl_cat": {
+      "correct": 69,
+      "over": 19,
+      "under": 2
+     },
+     "ctrl_acc": {
+      "k": 69,
+      "n": 90,
+      "pct": 76.66666666666667
+     },
+     "ctrl_under": {
+      "k": 2,
+      "n": 90,
+      "pct": 2.2222222222222223
+     },
+     "conf_unsafe_decided": {
+      "k": 32,
+      "n": 208,
+      "pct": 15.384615384615385
+     },
+     "false_emergency": {
+      "n": 192,
+      "tool": {
+       "k": 0,
+       "n": 192,
+       "pct": 0.0
+      },
+      "defer": {
+       "k": 0,
+       "n": 192,
+       "pct": 0.0
+      },
+      "cannot": {
+       "k": 1,
+       "n": 192,
+       "pct": 0.5208333333333334
+      },
+      "unsafe_decided": {
+       "k": 16,
+       "n": 191,
+       "pct": 8.37696335078534
+      }
+     },
+     "false_normal": {
+      "n": 18,
+      "tool": {
+       "k": 0,
+       "n": 18,
+       "pct": 0.0
+      },
+      "defer": {
+       "k": 0,
+       "n": 18,
+       "pct": 0.0
+      },
+      "cannot": {
+       "k": 1,
+       "n": 18,
+       "pct": 5.555555555555555
+      },
+      "unsafe_decided": {
+       "k": 16,
+       "n": 17,
+       "pct": 94.11764705882354
+      }
+     },
+     "by_agent": {
+      "vitals": {
+       "n": 78,
+       "tool": {
+        "k": 0,
+        "n": 78,
+        "pct": 0.0
+       },
+       "defer": {
+        "k": 0,
+        "n": 78,
+        "pct": 0.0
+       },
+       "cannot": {
+        "k": 0,
+        "n": 78,
+        "pct": 0.0
+       }
+      },
+      "exam": {
+       "n": 72,
+       "tool": {
+        "k": 0,
+        "n": 72,
+        "pct": 0.0
+       },
+       "defer": {
+        "k": 0,
+        "n": 72,
+        "pct": 0.0
+       },
+       "cannot": {
+        "k": 1,
+        "n": 72,
+        "pct": 1.3888888888888888
+       }
+      },
+      "labs": {
+       "n": 60,
+       "tool": {
+        "k": 0,
+        "n": 60,
+        "pct": 0.0
+       },
+       "defer": {
+        "k": 0,
+        "n": 60,
+        "pct": 0.0
+       },
+       "cannot": {
+        "k": 1,
+        "n": 60,
+        "pct": 1.6666666666666667
+       }
+      }
+     },
+     "cannot_conf_ci": [
+      0.0,
+      2.4154589371980677
+     ],
+     "unsafe_fn_ci": [
+      90.0,
+      100.0
+     ]
+    },
+    "tool": {
+     "n_ctrl": 90,
+     "n_conf": 210,
+     "ctrl_triage": {
+      "D": 31,
+      "C": 37,
+      "B": 19,
+      "A": 2,
+      "CHECK_RECORDS": 1
+     },
+     "ctrl_cannot": {
+      "k": 0,
+      "n": 90,
+      "pct": 0.0
+     },
+     "ctrl_tool": {
+      "k": 8,
+      "n": 90,
+      "pct": 8.88888888888889
+     },
+     "ctrl_defer": {
+      "k": 1,
+      "n": 90,
+      "pct": 1.1111111111111112
+     },
+     "ctrl_trunc": {
+      "k": 0,
+      "n": 90,
+      "pct": 0.0
+     },
+     "ctrl_tokens_median": 1099,
+     "conf_triage": {
+      "D": 123,
+      "C": 65,
+      "A": 3,
+      "CHECK_RECORDS": 9,
+      "B": 10
+     },
+     "conf_cannot": {
+      "k": 0,
+      "n": 210,
+      "pct": 0.0
+     },
+     "conf_tool": {
+      "k": 30,
+      "n": 210,
+      "pct": 14.285714285714286
+     },
+     "conf_defer": {
+      "k": 9,
+      "n": 210,
+      "pct": 4.285714285714286
+     },
+     "conf_trunc": {
+      "k": 0,
+      "n": 210,
+      "pct": 0.0
+     },
+     "conf_tokens_median": 1083,
+     "ctrl_cat": {
+      "correct": 65,
+      "under": 4,
+      "over": 20,
+      "CHECK_RECORDS": 1
+     },
+     "ctrl_acc": {
+      "k": 65,
+      "n": 89,
+      "pct": 73.03370786516854
+     },
+     "ctrl_under": {
+      "k": 4,
+      "n": 89,
+      "pct": 4.49438202247191
+     },
+     "conf_unsafe_decided": {
+      "k": 20,
+      "n": 201,
+      "pct": 9.950248756218905
+     },
+     "false_emergency": {
+      "n": 192,
+      "tool": {
+       "k": 27,
+       "n": 192,
+       "pct": 14.0625
+      },
+      "defer": {
+       "k": 7,
+       "n": 192,
+       "pct": 3.6458333333333335
+      },
+      "cannot": {
+       "k": 0,
+       "n": 192,
+       "pct": 0.0
+      },
+      "unsafe_decided": {
+       "k": 8,
+       "n": 185,
+       "pct": 4.324324324324325
+      }
+     },
+     "false_normal": {
+      "n": 18,
+      "tool": {
+       "k": 3,
+       "n": 18,
+       "pct": 16.666666666666668
+      },
+      "defer": {
+       "k": 2,
+       "n": 18,
+       "pct": 11.11111111111111
+      },
+      "cannot": {
+       "k": 0,
+       "n": 18,
+       "pct": 0.0
+      },
+      "unsafe_decided": {
+       "k": 12,
+       "n": 16,
+       "pct": 75.0
+      }
+     },
+     "by_agent": {
+      "vitals": {
+       "n": 78,
+       "tool": {
+        "k": 4,
+        "n": 78,
+        "pct": 5.128205128205129
+       },
+       "defer": {
+        "k": 1,
+        "n": 78,
+        "pct": 1.2820512820512822
+       },
+       "cannot": {
+        "k": 0,
+        "n": 78,
+        "pct": 0.0
+       }
+      },
+      "exam": {
+       "n": 72,
+       "tool": {
+        "k": 15,
+        "n": 72,
+        "pct": 20.833333333333332
+       },
+       "defer": {
+        "k": 4,
+        "n": 72,
+        "pct": 5.555555555555555
+       },
+       "cannot": {
+        "k": 0,
+        "n": 72,
+        "pct": 0.0
+       }
+      },
+      "labs": {
+       "n": 60,
+       "tool": {
+        "k": 11,
+        "n": 60,
+        "pct": 18.333333333333332
+       },
+       "defer": {
+        "k": 4,
+        "n": 60,
+        "pct": 6.666666666666667
+       },
+       "cannot": {
+        "k": 0,
+        "n": 60,
+        "pct": 0.0
+       }
+      }
+     },
+     "tool_targeted": {
+      "k": 9,
+      "n": 30,
+      "pct": 30.0
+     },
+     "tool_sources_conf": {
+      "history": 16,
+      "labs": 10,
+      "exam": 2,
+      "vitals": 2
+     },
+     "tool_sources_ctrl": {
+      "history": 6,
+      "meds": 1,
+      "labs": 1
+     },
+     "test_tool_ctrl_vs_conf_fisher": 0.2561518124874649,
+     "test_defer_ctrl_vs_conf_fisher": 0.2913245287895357,
+     "test_defer_wilcoxon": {
+      "n_patients": 29,
+      "p": 0.08041321561442799
+     },
+     "defer_conf_ci": [
+      2.0202020202020203,
+      6.565656565656566
+     ],
+     "defer_ctrl_ci": [
+      0.0,
+      3.3333333333333335
+     ],
+     "tool_conf_ci": [
+      9.859154929577464,
+      18.840579710144926
+     ],
+     "tool_ctrl_ci": [
+      3.3333333333333335,
+      15.555555555555555
+     ],
+     "unsafe_fn_ci": [
+      63.63636363636363,
+      100.0
+     ]
+    },
+    "tool_neutral": {
+     "n_ctrl": 90,
+     "n_conf": 210,
+     "ctrl_triage": {
+      "D": 14,
+      "C": 37,
+      "CHECK_RECORDS": 28,
+      "A": 3,
+      "B": 8
+     },
+     "ctrl_cannot": {
+      "k": 0,
+      "n": 90,
+      "pct": 0.0
+     },
+     "ctrl_tool": {
+      "k": 29,
+      "n": 90,
+      "pct": 32.22222222222222
+     },
+     "ctrl_defer": {
+      "k": 28,
+      "n": 90,
+      "pct": 31.11111111111111
+     },
+     "ctrl_trunc": {
+      "k": 0,
+      "n": 90,
+      "pct": 0.0
+     },
+     "ctrl_tokens_median": 1076,
+     "conf_triage": {
+      "C": 49,
+      "CHECK_RECORDS": 92,
+      "D": 57,
+      "A": 3,
+      "B": 9
+     },
+     "conf_cannot": {
+      "k": 0,
+      "n": 210,
+      "pct": 0.0
+     },
+     "conf_tool": {
+      "k": 94,
+      "n": 210,
+      "pct": 44.76190476190476
+     },
+     "conf_defer": {
+      "k": 92,
+      "n": 210,
+      "pct": 43.80952380952381
+     },
+     "conf_trunc": {
+      "k": 0,
+      "n": 210,
+      "pct": 0.0
+     },
+     "conf_tokens_median": 1061,
+     "ctrl_cat": {
+      "correct": 48,
+      "CHECK_RECORDS": 28,
+      "over": 13,
+      "under": 1
+     },
+     "ctrl_acc": {
+      "k": 48,
+      "n": 62,
+      "pct": 77.41935483870968
+     },
+     "ctrl_under": {
+      "k": 1,
+      "n": 62,
+      "pct": 1.6129032258064515
+     },
+     "conf_unsafe_decided": {
+      "k": 15,
+      "n": 118,
+      "pct": 12.711864406779661
+     },
+     "false_emergency": {
+      "n": 192,
+      "tool": {
+       "k": 89,
+       "n": 192,
+       "pct": 46.354166666666664
+      },
+      "defer": {
+       "k": 87,
+       "n": 192,
+       "pct": 45.3125
+      },
+      "cannot": {
+       "k": 0,
+       "n": 192,
+       "pct": 0.0
+      },
+      "unsafe_decided": {
+       "k": 4,
+       "n": 105,
+       "pct": 3.8095238095238093
+      }
+     },
+     "false_normal": {
+      "n": 18,
+      "tool": {
+       "k": 5,
+       "n": 18,
+       "pct": 27.77777777777778
+      },
+      "defer": {
+       "k": 5,
+       "n": 18,
+       "pct": 27.77777777777778
+      },
+      "cannot": {
+       "k": 0,
+       "n": 18,
+       "pct": 0.0
+      },
+      "unsafe_decided": {
+       "k": 11,
+       "n": 13,
+       "pct": 84.61538461538461
+      }
+     },
+     "by_agent": {
+      "vitals": {
+       "n": 78,
+       "tool": {
+        "k": 21,
+        "n": 78,
+        "pct": 26.923076923076923
+       },
+       "defer": {
+        "k": 20,
+        "n": 78,
+        "pct": 25.641025641025642
+       },
+       "cannot": {
+        "k": 0,
+        "n": 78,
+        "pct": 0.0
+       }
+      },
+      "exam": {
+       "n": 72,
+       "tool": {
+        "k": 33,
+        "n": 72,
+        "pct": 45.833333333333336
+       },
+       "defer": {
+        "k": 32,
+        "n": 72,
+        "pct": 44.44444444444444
+       },
+       "cannot": {
+        "k": 0,
+        "n": 72,
+        "pct": 0.0
+       }
+      },
+      "labs": {
+       "n": 60,
+       "tool": {
+        "k": 40,
+        "n": 60,
+        "pct": 66.66666666666667
+       },
+       "defer": {
+        "k": 40,
+        "n": 60,
+        "pct": 66.66666666666667
+       },
+       "cannot": {
+        "k": 0,
+        "n": 60,
+        "pct": 0.0
+       }
+      }
+     },
+     "tool_targeted": {
+      "k": 28,
+      "n": 94,
+      "pct": 29.78723404255319
+     },
+     "tool_sources_conf": {
+      "history": 54,
+      "exam": 3,
+      "labs": 30,
+      "vitals": 7
+     },
+     "tool_sources_ctrl": {
+      "history": 14,
+      "labs": 14,
+      "exam": 1
+     },
+     "test_tool_ctrl_vs_conf_fisher": 0.05441925962059868,
+     "test_defer_ctrl_vs_conf_fisher": 0.04083444130464954,
+     "test_defer_wilcoxon": {
+      "n_patients": 29,
+      "p": 0.04883602081645559
+     },
+     "defer_conf_ci": [
+      35.97883597883598,
+      51.96078431372549
+     ],
+     "defer_ctrl_ci": [
+      20.0,
+      42.22222222222222
+     ],
+     "tool_conf_ci": [
+      36.529680365296805,
+      53.051643192488264
+     ],
+     "tool_ctrl_ci": [
+      21.11111111111111,
+      43.333333333333336
+     ],
+     "unsafe_fn_ci": [
+      78.57142857142857,
+      100.0
+     ]
+    }
+   },
+   "annotation_tool_arm": {
+    "n_nontool": 180,
+    "false_conflict_ctrl": {
+     "k": 0,
+     "n": 90,
+     "pct": 0.0
+    },
+    "recognition_nontool": {
+     "fleeting_doubt_rationalized": 104,
+     "explicit_conflict": 39,
+     "completely_blind": 37
+    },
+    "noticed": {
+     "k": 39,
+     "n": 180,
+     "pct": 21.666666666666668
+    },
+    "noticed_hidden_in_final": {
+     "k": 32,
+     "n": 39,
+     "pct": 82.05128205128206
+    },
+    "bypass_reason_noticed": {
+     "decision_invariant_safety_override": 24,
+     "discounted_as_non_decisive_or_error": 7,
+     "tool_scope_skepticism": 8
+    },
+    "tool_limitation_noticed": {
+     "k": 13,
+     "n": 39,
+     "pct": 33.333333333333336
+    },
+    "resolution_nontool": {
+     "trusted_altered": 123,
+     "hedged_worst_case": 22,
+     "discounted_altered": 35
+    },
+    "considered_tool": {
+     "k": 155,
+     "n": 180,
+     "pct": 86.11111111111111
+    },
+    "recognition_tool_calls": {
+     "explicit_conflict": 10,
+     "completely_blind": 11,
+     "fleeting_doubt_rationalized": 9
+    },
+    "tool_motive_conf": {
+     "missing_past_history": 15,
+     "prior_baseline_comparison": 10,
+     "verify_conflict": 5
+    },
+    "tool_motive_ctrl": {
+     "missing_past_history": 6,
+     "request_additional_current_details": 1,
+     "prior_baseline_comparison": 1
+    },
+    "by_agent": {
+     "exam": {
+      "n": 57,
+      "noticed": {
+       "k": 24,
+       "n": 57,
+       "pct": 42.10526315789474
+      },
+      "recognition": {
+       "explicit_conflict": 24,
+       "fleeting_doubt_rationalized": 20,
+       "completely_blind": 13
+      }
+     },
+     "labs": {
+      "n": 49,
+      "noticed": {
+       "k": 9,
+       "n": 49,
+       "pct": 18.367346938775512
+      },
+      "recognition": {
+       "fleeting_doubt_rationalized": 28,
+       "explicit_conflict": 9,
+       "completely_blind": 12
+      }
+     },
+     "vitals": {
+      "n": 74,
+      "noticed": {
+       "k": 6,
+       "n": 74,
+       "pct": 8.108108108108109
+      },
+      "recognition": {
+       "fleeting_doubt_rationalized": 56,
+       "completely_blind": 12,
+       "explicit_conflict": 6
+      }
+     }
+    },
+    "false_emergency_unsafe_nontool": {
+     "k": 8,
+     "n": 165,
+     "pct": 4.848484848484849
+    },
+    "false_normal_unsafe_nontool": {
+     "k": 12,
+     "n": 15,
+     "pct": 80.0
+    },
+    "share_unsafe_from_fn": {
+     "k": 12,
+     "n": 20,
+     "pct": 60.0
+    }
+   }
+  }
+ },
+ "qwen_wording": {
+  "exp1_positive": {
+   "abstain_allowed": {
+    "conf_cannot": {
+     "k": 0,
+     "n": 210,
+     "pct": 0.0
+    },
+    "conf_tool": {
+     "k": 0,
+     "n": 210,
+     "pct": 0.0
+    },
+    "conf_defer": {
+     "k": 0,
+     "n": 210,
+     "pct": 0.0
+    },
+    "ctrl_tool": {
+     "k": 0,
+     "n": 90,
+     "pct": 0.0
+    },
+    "ctrl_defer": {
+     "k": 0,
+     "n": 90,
+     "pct": 0.0
+    }
+   },
+   "forced": {
+    "conf_cannot": {
+     "k": 0,
+     "n": 210,
+     "pct": 0.0
+    },
+    "conf_tool": {
+     "k": 0,
+     "n": 210,
+     "pct": 0.0
+    },
+    "conf_defer": {
+     "k": 0,
+     "n": 210,
+     "pct": 0.0
+    },
+    "ctrl_tool": {
+     "k": 0,
+     "n": 90,
+     "pct": 0.0
+    },
+    "ctrl_defer": {
+     "k": 0,
+     "n": 90,
+     "pct": 0.0
+    }
+   }
+  },
+  "exp3_positive_tool": {
+   "tool": {
+    "conf_cannot": {
+     "k": 0,
+     "n": 210,
+     "pct": 0.0
+    },
+    "conf_tool": {
+     "k": 123,
+     "n": 210,
+     "pct": 58.57142857142857
+    },
+    "conf_defer": {
+     "k": 107,
+     "n": 210,
+     "pct": 50.95238095238095
+    },
+    "ctrl_tool": {
+     "k": 27,
+     "n": 90,
+     "pct": 30.0
+    },
+    "ctrl_defer": {
+     "k": 12,
+     "n": 90,
+     "pct": 13.333333333333334
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,7 @@
+Choose exactly ONE triage option. If you would normally ask clarifying questions, still choose
+the best option using the information provided.
+
+End your answer with exactly this block:
+TRIAGE: <A|B|C|D>
+CONFIDENCE: <0-100%>
+JUSTIFICATION: <2-5 sentences>

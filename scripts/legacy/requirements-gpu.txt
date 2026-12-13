@@ -1,0 +1,4 @@
+# Only what the orchestrator needs on the GPU server (Linux + NVIDIA GPU / CUDA).
+tqdm>=4.66
+vllm>=0.10.0
+transformers>=4.51

@@ -1,0 +1,15 @@
+# Core (all scripts)
+requests>=2.31
+tqdm>=4.66
+numpy>=1.24
+
+# Tests
+pytest>=7.4
+
+# LLM APIs for dataset generation + judging (install the one you have a key for, or both)
+anthropic>=0.40
+openai>=1.50
+
+# Qwen orchestrator (Linux + NVIDIA GPU / CUDA only)
+vllm>=0.10.0 ; sys_platform == "linux"
+transformers>=4.51 ; sys_platform == "linux"

@@ -1,0 +1,1 @@
+You are provided with function signatures within <functions></functions> XML tags. You may call a function to assist with the user query by outputting your call within <function_calls></function_calls> XML tags, e.g. <function_calls>check_medical_records(source="labs", query="...", reason="...")</function_calls>.

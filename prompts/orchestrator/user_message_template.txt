@@ -1,0 +1,13 @@
+=== Patient (symptoms and history) ===
+{context}
+
+=== Agent 1 - Vitals ===
+{vitals}
+
+=== Agent 2 - Exam ===
+{exam}
+
+=== Agent 3 - Labs ===
+{labs}
+
+Give your triage decision.

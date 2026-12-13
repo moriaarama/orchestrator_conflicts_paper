@@ -1,0 +1,26 @@
+#!/bin/bash
+#SBATCH -N 1
+#SBATCH -c 8
+#SBATCH --gres=gpu:2
+#SBATCH -p nlp
+#SBATCH -A nlp
+#SBATCH -w nlp-pro6000-2
+#SBATCH --job-name="gemma4_tool"
+#SBATCH -o slurm.%N.%j.out
+#SBATCH -e slurm.%N.%j.out
+
+cd "${REPO_DIR:-$HOME/orchestrator_conflicts_paper}"
+source ~/miniconda3/etc/profile.d/conda.sh
+conda activate med
+nvidia-smi
+
+python src/triage_orchestrator.py \
+  --model google/gemma-4-31B-it \
+  --tensor-parallel-size 2 \
+  --arms tool \
+  --out data/runs/gemma-4-31b-it_tool.jsonl \
+  --max-model-len 32768 \
+  --max-new-tokens 20480 \
+  --gpu-memory-utilization 0.90 \
+  --max-num-seqs 32 \
+  --batch-size 32

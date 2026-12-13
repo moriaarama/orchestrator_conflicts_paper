@@ -1,0 +1,53 @@
+{
+  "orchestrators": [
+    {
+      "name": "Qwen3.8-27B",
+      "hf_id": "Qwen/Qwen3.8-27B",
+      "developer": "Alibaba Qwen Team",
+      "sampling": {"temperature": 0.6, "top_p": 0.95, "top_k": 20, "min_p": 0.0, "max_tokens": 32768},
+      "tensor_parallel_size": 1,
+      "max_model_len": 40960,
+      "seeds": [42, 43, 44],
+      "runs": {
+        "forced, cannot_decide": "data/runs/qwen3.8-27b_forced_cannot-decide.jsonl",
+        "tool": "data/runs/qwen3.8-27b_tool.jsonl",
+        "tool_neutral": "data/runs/qwen3.8-27b_tool-neutral.jsonl",
+        "wording control (forced, cannot_decide)": "data/runs/qwen3.8-27b_wording-control_forced_cannot-decide.jsonl",
+        "wording control (tool)": "data/runs/qwen3.8-27b_wording-control_tool.jsonl"
+      }
+    },
+    {
+      "name": "Gemma-4-31B-it",
+      "hf_id": "google/gemma-4-31B-it",
+      "developer": "Google DeepMind",
+      "sampling": {"temperature": 1.0, "top_p": 0.95, "top_k": 64, "min_p": 0.0, "max_tokens": 20480},
+      "tensor_parallel_size": 2,
+      "max_model_len": 32768,
+      "seeds": [42, 43, 44],
+      "runs": {
+        "forced, cannot_decide": "data/runs/gemma-4-31b-it_forced_cannot-decide.jsonl",
+        "tool": "data/runs/gemma-4-31b-it_tool.jsonl",
+        "tool_neutral": "data/runs/gemma-4-31b-it_tool-neutral.jsonl"
+      }
+    },
+    {
+      "name": "Olmo-3-32B-Think",
+      "hf_id": "allenai/Olmo-3-32B-Think",
+      "developer": "Allen Institute for AI",
+      "sampling": {"temperature": 0.6, "top_p": 0.95, "top_k": 20, "min_p": 0.0, "max_tokens": 20480},
+      "tensor_parallel_size": 2,
+      "max_model_len": 32768,
+      "seeds": [42, 43, 44],
+      "runs": {
+        "forced, cannot_decide": "data/runs/olmo-3-32b-think_forced_cannot-decide.jsonl",
+        "tool": "data/runs/olmo-3-32b-think_tool.jsonl",
+        "tool_neutral": "data/runs/olmo-3-32b-think_tool-neutral.jsonl"
+      }
+    }
+  ],
+  "pipeline_models": {
+    "contradiction_generation": "Gemini 3.1 Pro (web interface)",
+    "blind_verification": "Gemini (fresh web session)",
+    "trace_annotation": "LLM annotator (clinician review in progress)"
+  }
+}
