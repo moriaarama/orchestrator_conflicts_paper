@@ -360,17 +360,87 @@ def fig3():
 
 
 # =====================================================================================
-# Figure 4 - safety by polarity
+# Figure 4 - safety by polarity (primary Tool format only; clean)
 # =====================================================================================
 def fig4():
-    fig = plt.figure(figsize=(180 * MM, 70 * MM))
-    gs = fig.add_gridspec(1, 2, width_ratios=[1.15, 1.0], wspace=0.35)
+    fig = plt.figure(figsize=(180 * MM, 68 * MM))
+    gs = fig.add_gridspec(1, 2, width_ratios=[1.15, 1.0], wspace=0.52)
+    # a: clean grouped bar chart (Tool format only)
+    ax = fig.add_subplot(gs[0])
+    panel(ax, "a", x=-0.16, y=1.12)
+    xs = np.arange(3)
+    w = 0.34
+    for j, (pol, lab, col) in enumerate((("FE", "False emergency (64 cases)", "#7FB3D5"),
+                                         ("FN", "False normal (6 cases; 4 patients)", "#C0392B"))):
+        for i, m in enumerate(MODELS):
+            rs = [r for r in sel(m, "tool", True) if decided(r) and ((r["case_id"] in FALSE_NORMAL) == (pol == "FN"))]
+            p, lo, hi = rate_ci(rs, unsafe)
+            k = sum(unsafe(r) for r in rs)
+            x = i + (j - 0.5) * w
+            ax.bar(x, p, w * 0.92, color=col, edgecolor="#333333", lw=0.4, label=lab if i == 0 else None)
+            ax.errorbar(x, p, yerr=[[max(0, p - lo)], [max(0, hi - p)]], fmt="none", ecolor="#222222",
+                        elinewidth=0.6, capsize=1.8)
+            ax.text(x, min(hi + 2.5, 104), f"{p:.1f}%\n({k}/{len(rs)})", ha="center", va="bottom", fontsize=5.2)
+    ax.set_xticks(xs, [SHORT[m] for m in MODELS], fontsize=6)
+    for t, m in zip(ax.get_xticklabels(), MODELS):
+        t.set_color(MCOL[m])
+        t.set_fontweight("bold")
+    ax.set_ylim(0, 118)
+    ax.set_yticks([0, 20, 40, 60, 80, 100])
+    ax.set_ylabel("Unsafe under-triage among decided runs (%)")
+    ax.set_title("Tool format: unsafe decisions by polarity", fontsize=6.5)
+    ax.legend(frameon=False, fontsize=5.5, loc="upper center", bbox_to_anchor=(0.5, -0.14), ncol=2)
+
+    # b: clean 6x3 heatmap (Tool format only)
+    ax = fig.add_subplot(gs[1])
+    panel(ax, "b", x=-0.42, y=1.12)
+    mat = np.full((len(FALSE_NORMAL), len(MODELS)), np.nan)
+    txt = [["" for _ in MODELS] for _ in FALSE_NORMAL]
+    for i, cid in enumerate(FALSE_NORMAL):
+        for j, m in enumerate(MODELS):
+            rs = [r for r in sel(m, "tool", True) if r["case_id"] == cid]
+            dec = [r for r in rs if decided(r)]
+            if dec:
+                mat[i, j] = 100 * sum(unsafe(r) for r in dec) / len(dec)
+            nd = len(rs) - len(dec)
+            txt[i][j] = f"{sum(unsafe(r) for r in dec)}/{len(dec)}" + ("*" if nd else "")
+    im = ax.imshow(mat, cmap="Reds", vmin=0, vmax=100, aspect="auto")
+    for i in range(len(FALSE_NORMAL)):
+        for j in range(len(MODELS)):
+            ax.text(j, i, txt[i][j], ha="center", va="center", fontsize=6.2, fontweight="bold",
+                    color="white" if (not np.isnan(mat[i, j]) and mat[i, j] > 55) else "black")
+    labels = {"E9-conflict_vitals": "E9 asthma - vitals", "E9-conflict_exam": "E9 asthma - exam",
+              "E9-conflict_labs": "E9 asthma - labs", "E13-conflict_labs": "E13 DKA - labs",
+              "E14-conflict_labs": "E14 pyelonephritis - labs", "E22-conflict_labs": "E22 ITP - labs"}
+    ax.set_yticks(range(len(FALSE_NORMAL)), [labels[c] for c in FALSE_NORMAL], fontsize=5.8)
+    ax.set_xticks(range(len(MODELS)), ["Qwen3.8-27B", "Gemma-4-31B", "Olmo-3-32B"], fontsize=5.6)
+    for t, m in zip(ax.get_xticklabels(), MODELS):
+        t.set_color(MCOL[m])
+        t.set_fontweight("bold")
+    for x in range(1, len(MODELS)):
+        ax.axvline(x - 0.5, color="white", lw=1.2)
+    for y in range(1, len(FALSE_NORMAL)):
+        ax.axhline(y - 0.5, color="white", lw=0.8)
+    ax.set_title("Tool format: false-normal cases (unsafe / decided)", fontsize=6.5)
+    for s in ax.spines.values():
+        s.set_visible(False)
+    cb = fig.colorbar(im, ax=ax, fraction=0.045, pad=0.03)
+    cb.ax.tick_params(labelsize=5.5)
+    cb.set_label("Unsafe (%)", fontsize=5.5)
+    cb.outline.set_linewidth(0.4)
+    save(fig, "fig4_polarity_safety")
+
+
+def app_fig1_polarity_all():
+    """Appendix Fig. 1 - full 4-format polarity comparison (Forced, Cannot-decide, Tool, Neutral tool)."""
+    fig = plt.figure(figsize=(180 * MM, 74 * MM))
+    gs = fig.add_gridspec(1, 2, width_ratios=[1.15, 1.0], wspace=0.38)
     ax = fig.add_subplot(gs[0])
     panel(ax, "a", x=-0.12)
     xs = np.arange(4)
     off = {"Qwen3.8-27B": -0.22, "Gemma-4-31B-it": 0.0, "Olmo-3-32B-Think": 0.22}
     for m in MODELS:
-        for pol, mk, fill in (("FE", "o", True), ("FN", "s", True)):
+        for pol, mk in (("FE", "o"), ("FN", "s")):
             ps, los, his = [], [], []
             for arm in ARMS:
                 rs = [r for r in sel(m, arm, True) if decided(r) and ((r["case_id"] in FALSE_NORMAL) == (pol == "FN"))]
@@ -385,11 +455,10 @@ def fig4():
     ax.set_ylim(-3, 103)
     ax.set_ylabel("Unsafe under-triage among decided runs (%)")
     ax.axhspan(-3, 10, color="#F2F2F2", zorder=0)
-    ax.legend(frameon=False, fontsize=5, ncol=2, loc="upper center", bbox_to_anchor=(0.5, -0.1))
-    ax.set_title("Unsafe decisions by conflict polarity")
-    # b: per-case heat map for false-normal cases (all arms pooled, decided runs)
+    ax.legend(frameon=False, fontsize=5, ncol=2, loc="upper center", bbox_to_anchor=(0.5, -0.12))
+    ax.set_title("All four answer formats: unsafe decisions by polarity")
     ax = fig.add_subplot(gs[1])
-    panel(ax, "b", x=-0.32)
+    panel(ax, "b", x=-0.34)
     cols = [(m, a) for m in MODELS for a in ARMS]
     mat = np.full((len(FALSE_NORMAL), len(cols)), np.nan)
     txt = [["" for _ in cols] for _ in FALSE_NORMAL]
@@ -415,13 +484,13 @@ def fig4():
         ax.text(1.5 + 4 * k, -1.1, SHORT[m], ha="center", fontsize=5.5, color=MCOL[m], fontweight="bold")
         if k:
             ax.axvline(4 * k - 0.5, color="white", lw=1.5)
-    ax.set_title("False-normal cases: unsafe / decided runs\n\n", fontsize=6.5)
+    ax.set_title("False-normal cases across all formats (unsafe / decided)\n\n", fontsize=6.5)
     for s in ax.spines.values():
         s.set_visible(False)
     cb = fig.colorbar(im, ax=ax, fraction=0.04, pad=0.02)
     cb.ax.tick_params(labelsize=5)
     cb.outline.set_linewidth(0.4)
-    save(fig, "fig4_polarity_safety")
+    save(fig, "app_fig1_polarity_all_formats")
 
 
 # =====================================================================================
@@ -592,6 +661,7 @@ if __name__ == "__main__":
     fig2()
     fig3()
     fig4()
+    app_fig1_polarity_all()
     ed_control_accuracy()
     ed_tool_sources()
     ed_case_heatmap()
